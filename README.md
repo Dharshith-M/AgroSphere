@@ -135,7 +135,7 @@ Gas Level: 185
 
 ## 👤 Author
 
-Eswar B  
+M Dharshith  
 B.Tech – Artificial Intelligence & Data Science  
 
 GitHub: https://github.com/Eswar-AIDS
